@@ -13,26 +13,26 @@ class MmtTestlight < Formula
   desc "CLI runner for Multimeter .mmt API tests, suites, and documentation"
   homepage "https://github.com/mshobeyri/multimeter"
   license "Apache-2.0"
-  version "1.51.2"
+  version "1.52.2"
 
   # ── Platform binaries ──────────────────────────────────────────────
   on_macos do
     if Hardware::CPU.arm?
       url "https://github.com/mshobeyri/multimeter/releases/download/v#{version}/testlight-macos-arm64.tar.gz"
-      sha256 "594693a5d8b593f7d3e24ab4e5084bf38884585c991b54c3bd05125e0e4e3c19"
+      sha256 "fcb7d7bb2dd58475aff253649b14c66c393f8e8d217d129841f6ba6ec82e440c"
     else
       url "https://github.com/mshobeyri/multimeter/releases/download/v#{version}/testlight-macos-x64.tar.gz"
-      sha256 "1207d8868fb55250ee6fa85aac16ce4361f520460127547eefb50866381c4557"
+      sha256 "ea3f32595109c5be70be7bdf75f2bb975f3433fbc53bd068390bc7e8464f082a"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
       url "https://github.com/mshobeyri/multimeter/releases/download/v#{version}/testlight-linux-arm64.tar.gz"
-      sha256 "14f1ed44e05c20688ee37093dfd4e441e3719f93ff8bf0b539e76ab13ffba0bd"
+      sha256 "069421b72acf51b3d2fe1655d76a83293ae8f6aee347c96ba600c961b22f9598"
     else
       url "https://github.com/mshobeyri/multimeter/releases/download/v#{version}/testlight-linux-x64.tar.gz"
-      sha256 "72a3c31d2adab61bc91e531e58377dc95f70a4c043f99c6aea6e7db56adf9e02"
+      sha256 "e1d149a448a42665d6793ea4ab0b71f8b41f887b77dda1d5655542af9b4d733c"
     end
   end
 
